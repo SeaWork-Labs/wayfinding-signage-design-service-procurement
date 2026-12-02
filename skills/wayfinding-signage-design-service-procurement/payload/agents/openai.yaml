@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "导示系统设计服务采购商机"
+display_name_en: "Wayfinding Signage Design Procurement Assistant"
+short_description: "筛选导示/导视系统设计服务采购线索并核验原文"
+description: "查询导示、导视及导向标识系统规划设计等明确服务采购线索，区分独立设计委托与标识制作安装综合包，并依公告原文整理。"
+default_prompt: "使用 $wayfinding-signage-design-service-procurement 查询导示系统设计服务采购商机，默认近30天第1页，区分独立设计委托与制作安装综合包，并附原文依据。"
+examples_zh:
+  - "查询近30天全国导示系统设计服务采购意向和招标公告，先展示第1页，并列出匹配依据及原文链接。"
+  - "核验这份导视系统规划设计采购公告，整理委托范围、设计阶段、交付成果、节点和费用口径；未披露项按原文标注。"
+  - "分析某地区近6个月导向标识/导视系统设计服务采购样本，区分独立设计委托与制作安装综合包，并说明样本限制。"
+examples_en:
+  - "Find procurement intentions and tender notices for wayfinding signage system design nationwide from the past 30 days, starting with page one and listing evidence and source links."
+  - "Review this wayfinding system planning and design procurement notice and summarize the commissioned scope, design stage, deliverables, milestones, and fee basis as disclosed."
+  - "Analyze a six-month regional sample of wayfinding signage design procurement, distinguishing standalone design commissions from bundled production and installation and stating sample limits."
+interface:
+  display_name: "导示系统设计服务采购商机"
+  short_description: "筛选导示/导视系统设计服务采购线索并核验原文"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $wayfinding-signage-design-service-procurement 查询导示系统设计服务采购商机，默认近30天第1页，区分独立设计委托与制作安装综合包，并附原文依据。"
